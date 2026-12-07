@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Code-Driven 2.5D/3D Lore Documentary</title>
+  <style>
+    @font-face { font-family: 'Cinzel'; src: url('./fonts/Cinzel-700.ttf') format('truetype'); font-weight: 700; font-style: normal; }
+    @font-face { font-family: 'Cinzel'; src: url('./fonts/Cinzel-900.ttf') format('truetype'); font-weight: 900; font-style: normal; }
+    @font-face { font-family: 'UnifrakturMaguntia'; src: url('./fonts/UnifrakturMaguntia.ttf') format('truetype'); font-weight: 400; font-style: normal; }
+    @font-face { font-family: 'Oswald'; src: url('./fonts/Oswald-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; }
+    @font-face { font-family: 'Inter'; src: url('./fonts/Inter-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; }
+    @font-face { font-family: 'JetBrains Mono'; src: url('./fonts/JetBrainsMono-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; }
+    @font-face { font-family: 'Montserrat'; src: url('./fonts/Montserrat-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; }
+    html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+    canvas#stage { display: block; width: 100vw; height: 100vh; object-fit: contain; }
+  </style>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./node_modules/three/build/three.module.js",
+      "three/addons/": "./node_modules/three/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="stage" width="1920" height="1080"></canvas>
+  <script type="module" src="./film.js"></script>
+</body>
+</html>

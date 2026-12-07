@@ -1,0 +1,98 @@
+{
+  "title": "What If You Were Born as <Character Name>?",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "character_bible": {
+    "subject": "<Character Name>",
+    "universe": "<Game / History / Fiction>",
+    "baby_gag_items": ["<signature armor/hat>", "<signature weapon/tool>", "<signature companion/token>"],
+    "core_wound": "<early mystery or threat>"
+  },
+  "beats": [
+    {
+      "id": "hook_01_intro",
+      "act": "hook",
+      "device": "hero_title_card",
+      "t_start": 0.0,
+      "t_end": 2.7,
+      "palette": "inferno",
+      "spoken": "If you were born as <Name>...",
+      "camera": { "zoom_from": 1.0, "zoom_to": 1.06, "pan_x": [0, -20], "shake_at": [] },
+      "overlays": [
+        { "kind": "title_card", "main": "<CHARACTER NAME>", "sub": "(that's you)", "at": 0.8 }
+      ],
+      "sfx": [{ "sound": "deep_boom", "at": 0.0, "db": -10 }]
+    },
+    {
+      "id": "hook_02_feat1",
+      "act": "hook",
+      "device": "action_beat",
+      "t_start": 2.7,
+      "t_end": 5.8,
+      "palette": "inferno",
+      "spoken": "...you'd survive <dramatic feat 1>...",
+      "camera": { "zoom_from": 1.0, "zoom_to": 1.08, "pan_x": [-15, 15], "shake_at": [4.1] },
+      "overlays": [
+        { "kind": "callout_arrow", "text": "<LANDMARK OR FOE>", "at": 3.4 }
+      ],
+      "sfx": [{ "sound": "whoosh", "at": 2.6, "db": -12 }]
+    },
+    {
+      "id": "hook_03_origin_pivot",
+      "act": "transition",
+      "device": "atmospheric_crane_dissolve",
+      "t_start": 12.6,
+      "t_end": 13.6,
+      "spoken": "But right now...",
+      "sfx": [{ "sound": "whoosh", "pre_lap": 0.15, "at": 12.6, "db": -12 }]
+    },
+    {
+      "id": "origin_01_baby_gag",
+      "act": "origin",
+      "device": "chibi_crib_gag",
+      "t_start": 13.6,
+      "t_end": 19.2,
+      "palette": "nocturnal",
+      "spoken": "...you're a baby. No X, no Y, not even Z.",
+      "overlays": [
+        { "kind": "dashed_gag", "items": [
+          { "label": "X", "vanish_at": 15.8 },
+          { "label": "Y", "vanish_at": 16.9 },
+          { "label": "Z", "vanish_at": 18.1 }
+        ]}
+      ],
+      "sfx": [
+        { "sound": "pop", "at": 15.8, "db": -14 },
+        { "sound": "pop", "at": 16.9, "db": -14 },
+        { "sound": "pop", "at": 18.1, "db": -14 }
+      ]
+    },
+    {
+      "id": "origin_02_dossier",
+      "act": "origin",
+      "device": "dossier_desk",
+      "t_start": 19.2,
+      "t_end": 25.0,
+      "palette": "dossier",
+      "spoken": "No record ever shows the day you were born.",
+      "overlays": [
+        { "kind": "stamp_badge", "label": "UNKNOWN", "at": 21.0 }
+      ],
+      "sfx": [
+        { "sound": "paper_flip", "at": 19.2, "db": -15 },
+        { "sound": "stamp_thud", "at": 21.0, "db": -8 }
+      ]
+    },
+    {
+      "id": "ch1_card",
+      "act": "chapter_1",
+      "device": "chapter_card",
+      "t_start": 25.0,
+      "t_end": 27.2,
+      "chapter_label": "CHAPTER I",
+      "title": "The Beginning",
+      "sfx": [{ "sound": "deep_boom", "at": 25.0, "db": -11 }]
+    }
+  ]
+}
